@@ -1,0 +1,22 @@
+{
+  "profile": "rapid-performance",
+  "preferredLoader": "fabric",
+  "automatic": true,
+  "mods": [
+    { "id": "sodium", "name": "Sodium", "required": true },
+    { "id": "lithium", "name": "Lithium", "required": true },
+    { "id": "krypton", "name": "Krypton", "required": true },
+    { "id": "immediatelyfast", "name": "ImmediatelyFast", "required": true },
+    { "id": "ferritecore", "name": "FerriteCore", "required": true }
+  ],
+  "safety": {
+    "resolveMinecraftVersion": true,
+    "resolveLoaderCompatibility": true,
+    "resolveDependencies": true,
+    "verifyDownloads": true,
+    "skipUnsupported": true,
+    "preserveExistingFiles": true,
+    "neverOverwriteUnknownFiles": true
+  },
+  "note": "This is a desired configuration only. No mod downloader or installer is implemented in this starter."
+}
