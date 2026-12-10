@@ -1,6 +1,0 @@
-{
-  "edition": "java",
-  "preferredLoader": "fabric",
-  "versionPolicy": "discover-compatible-releases",
-  "note": "Do not hardcode a claim that every mod supports every Minecraft version. Resolve compatibility from trusted mod metadata."
-}
