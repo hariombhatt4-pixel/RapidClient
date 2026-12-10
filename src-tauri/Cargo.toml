@@ -1,0 +1,18 @@
+[package]
+name = "rapid-client"
+version = "1.0.0"
+description = "RAPID CLIENT launcher"
+authors = ["RAPID CLIENT contributors"]
+edition = "2021"
+
+[lib]
+name = "rapid_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["v4", "serde"] }
