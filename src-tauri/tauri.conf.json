@@ -25,10 +25,17 @@
     }
   },
   "bundle": {
-    "active": true,
-    "targets": "all",
-    "category": "Game",
-    "shortDescription": "Cross-platform Minecraft launcher shell",
-    "longDescription": "An open-source launcher project for managing Minecraft Java installations."
+  "active": true,
+  "targets": ["deb", "rpm", "appimage", "msi", "nsis", "app"],
+  "category": "Game",
+  "shortDescription": "Cross-platform Minecraft launcher",
+  "longDescription": "RAPID CLIENT - A cross-platform Minecraft Java launcher.",
+  "icon": [
+    "icons/32x32.png",
+    "icons/128x128.png",
+    "icons/128x128@2x.png",
+    "icons/icon.icns",
+    "icons/icon.ico"
+  ]
   }
 }
