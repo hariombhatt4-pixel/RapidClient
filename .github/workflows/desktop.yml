@@ -46,6 +46,9 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Generate launcher icons
+        run: npm run tauri -- icon src/assets/logo.png
+
       - name: Build RAPID CLIENT
         run: npm run tauri -- build
 
