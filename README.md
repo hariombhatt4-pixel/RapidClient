@@ -91,3 +91,5 @@ The UI currently uses a text logo, so the app can run before you upload artwork.
 ## License
 
 MIT. See `LICENSE`.
+
+by AL STUDIOS 
